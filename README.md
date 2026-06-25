@@ -55,6 +55,8 @@ Claude will then go through 4 phases:
 3. Generate a course outline
 4. Generate individual lesson files
 
+**Tip:** Before generating a tutorial, you can quickly browse the project on DeepWiki to get an overview. Just replace `github` with `deepwiki` in the repo URL — for example, `https://deepwiki.com/yaokairui/project-tutorial-generator`.
+
 #### Output Structure
 
 ```
@@ -130,6 +132,8 @@ Claude 会依次执行 4 个阶段：
 2. 生成学习指南
 3. 生成课程大纲
 4. 逐节生成课程文件
+
+**提示：** 在生成教程之前，你可以用 DeepWiki 快速浏览项目全貌。只需把仓库地址里的 `github` 替换成 `deepwiki` 即可打开 —— 例如 `https://deepwiki.com/yaokairui/project-tutorial-generator`。
 
 #### 输出结构
 
